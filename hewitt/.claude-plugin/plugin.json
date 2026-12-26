@@ -1,0 +1,9 @@
+{
+  "name": "hewitt",
+  "version": "0.1.0",
+  "description": "Hewitt verification gate and MCP connection for Claude Code",
+  "author": {
+    "name": "Viral Ventures LLC"
+  },
+  "homepage": "https://hewitt.build"
+}

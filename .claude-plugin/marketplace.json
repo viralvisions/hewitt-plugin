@@ -1,0 +1,12 @@
+{
+  "name": "hewitt",
+  "owner": {
+    "name": "Viral Ventures LLC"
+  },
+  "plugins": [
+    {
+      "name": "hewitt",
+      "source": "./hewitt"
+    }
+  ]
+}

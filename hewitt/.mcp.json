@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "hewitt": {
+      "type": "http",
+      "url": "https://hewitt.build/mcp",
+      "headers": {
+        "Authorization": "Bearer ${HEWITT_KEY}"
+      }
+    }
+  }
+}
